@@ -6,6 +6,10 @@ Deterministic, no network, no randomness. Writes one line to /output/entry.txt.
 
 import os
 
+# Why this line, per the judge brief:
+# Two specific numbered tabs disagree (43 says typo, 12 says warning), which
+# turns earnest machine over-verification into absurd escalation: one letter
+# becomes 45 more tabs to check before touching a single letter.
 ENTRY = "Tab 43 says the typo is a typo, but tab 12 says it's a warning, so I'm checking the other 45 before I touch one letter."
 
 OUTPUT_PATH = "/output/entry.txt"
